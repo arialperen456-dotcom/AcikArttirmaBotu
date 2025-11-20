@@ -1,1 +1,1 @@
-# Ac-kArtt-rmaBoru
+# Açık Arttırma Botu
